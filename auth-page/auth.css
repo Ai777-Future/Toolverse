@@ -12,6 +12,45 @@
       background-color: black;
     }
 
+    nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    nav .logo>img {
+        width: 7vw;
+    }
+
+    nav .primary-btn {
+        background: none;
+        border: none;
+        font-weight: bold;
+        color: var(--text-col);
+        cursor: pointer;
+    }
+
+    nav .secondary-btn {
+        padding: 10px;
+        border-radius: 20px;
+        border: none;
+        background-color: var(--primary);
+        color: var(--text-col);
+        margin-left: 30px;
+
+    }
+
+    nav .secondary-btn:hover {
+        cursor: pointer;
+        background-color: var(--press);
+        transform: scale(1.1) translateY(-5px);
+        transition: 0.5s ease;
+    }
+
+    nav .secondary-btn:active {
+        transform: scale(1) translateY(0px);
+    }
+
     .main-Cont {
       position: relative;
       width: 100%;

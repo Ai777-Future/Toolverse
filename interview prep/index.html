@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        nav{
+            background-color: black;
+            padding: 15px;
+        }
+        
+        nav ul{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+         @media only screen and (max-width:450px)  {
+            nav ul{
+                flex-direction: column;
+                margin-top: 15px;
+            }
+            
+        }
+
+        li{
+            list-style: none;
+            /* margin-left: 15px; */
+            
+        }
+
+        li a{
+            text-decoration: none;
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        
+        <nav>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">PRICING</a></li>
+                <li><a href="#">ABOUT US</a></li>
+                <li><a href="#">CONTACT US</a></li>
+                <li><a href="#">SERVICES</a></li>
+            </ul>
+        </nav>
+    </header>
+
+</body>
+</html>

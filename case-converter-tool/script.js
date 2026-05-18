@@ -100,7 +100,7 @@ five.addEventListener("click", function () {
   } else {
     const text = result.innerHTML;
     navigator.clipboard.writeText(text);
-    alert("Copied");
+    // alert("Copied");
     resultbox.style.display = "block";
     mainbox.style.display = "block";
   }

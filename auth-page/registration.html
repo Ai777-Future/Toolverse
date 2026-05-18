@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="/auth-page/registration.css">
+</head>
+<body>
+
+    <div class="main-cont">
+        <nav>
+            <div class="logo">
+                <img src="/assests/toolverse-logo.png" alt="ToolVerse-Logo">
+            </div>
+            <div class="auth-btns">
+                <button class="primary-btn" id="Log-in-btn">LOGIN</button>
+                <button class="secondary-btn" id="Register-btn">REGISTER</button>
+            </div>
+        </nav>
+        <section class="register-form">
+            <div class="back-image">
+                <img src="https://i.ibb.co/mrQ2NkC4/Object.png" alt="Object" border="0">
+            </div>
+            <div class="glass-background">
+
+                <div class="left">
+                    <div class="image">
+                        <img src="https://i.ibb.co/4wR0TL6T/Robot.png" alt="robot.jpg">
+                    </div>
+                    <div class="heading">
+                        <h1>Nice to meet <br> you :) </h1>
+                        <p>Just register to join with us</p>
+                    </div>
+                </div>
+                <div class="right">
+                    <h5 id="Register-Text">Register</h5>
+                    <h5 id="Log-txt" style="display: none;">Login</h5>
+
+                    <div class="social-media-buttons">
+                        <button id="facebook"><i class="fa-brands fa-facebook-f icon"></i>FACEBOOK</button>
+                        <button id="Github"><i class="fa-brands fa-github icon"></i>GITHUB</button>
+                        <button id="Google"><i class="fa-brands fa-google icon"></i>GOOGLE</button>
+                    </div>
+                    <div class="divider">
+                        <span>Or login with email</span>
+                    </div>
+                    <div class="register-details">
+                        <form action="">
+                            <input type="text" , placeholder="Full Name" class="one" required id="login-detail" autocomplete="off">
+                            <input type="email" , placeholder="Email" class="two" required id="login-email" autocomplete="off">
+                            <div class="row"> <input type="password" , placeholder="Password" class="other" required id="login-pass">
+                                <input type="password" , placeholder="ConfirmPassword" class="other" required id="confirm-pass" autocomplete="off">
+                            </div>
+                            <br>
+                            <div class="terms">
+                                <label class="checkbox-container">
+                                    <input type="checkbox" required>
+                                    <span class="checkmark"></span>
+                                    <span class="terms-text">
+                                        I have read and accept the
+                                        <a href="/consent pages/term.html" target="_blank">Terms of Service</a> &
+                                        <a href="/consent pages/policy.html" target="_blank">Privacy Policy</a><span class="star">*</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </form>
+                        <button id="Submit-btn">CONTINUE</button>
+                        <button id="Sign-btn" style="display: none;">Sign In</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+            <footer>
+        <div class="foot-heading">
+            <h3>ToolVerse. We're here</h3>
+            <p>Hello, we are ToolVerse. crafting fast, free, and functional tools so your ideas shine brighter and
+                <br> your workflow stays effortless.
+            </p>
+            <div class="foot-btn">
+                <button class="f-btn1">👀 insights</button>
+                <button class="f-btn2">👋 Contact</button>
+            </div>
+        </div>
+        <div class="foot-bottom">
+            <div class="logo">
+                <!-- <span class="gradient-text">ToolVerse</span> -->
+                <img src="https://i.ibb.co/Vck6dDx6/toolverse-logo.png" alt="toolverse-logo" border="0">
+            </div>
+            <div class="copyright">
+                <p>&copy; ToolVerse, All Rights Reserved.</p>
+            </div>
+            <div class="social-icon">
+                <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="nameplate"><i class="fa-solid fa-shield-halved"></i> Desgin & Devloped By Sandeep Singh</div>
+    </footer>
+
+    </div>
+<script src="/auth-page/register.js"></script>
+</body>
+
+</html>

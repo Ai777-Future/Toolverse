@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404-Error</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+        :root {
+            --font-family: "Montserrat", sans-serif;
+            --Background-Color: #000000;
+            --text-color: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            background-color: var(--Background-Color);
+            color: var(--text-color);
+            font-family: var(--font-family);
+        }
+
+        header {
+            width: 100%;
+            padding: 0px 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            /* background-color: #000; */
+            /* border-bottom: 1px solid rgba(255, 255, 255, 0.1); */
+            z-index: 1;
+            position: sticky;
+        }
+
+
+        /* ---- LOGO ---- */
+        .logo>img {
+            width: 150px;
+        }
+
+        /* ---- NAV MENU ---- */
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #b300ff;
+        }
+
+        /* ---- RIGHT SIDE ---- */
+        .right-head {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .right-head i {
+            color: #fff;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .right-head i:hover {
+            color: #b300ff;
+        }
+
+        .right-head button {
+            background: #6a00ff;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .right-head button:hover {
+            background: #b300ff;
+        }
+
+        .background-top-img img {
+            width: 100%;
+            height: auto;
+            position: absolute;
+            top: 0;
+
+
+
+
+        }
+
+        .rectangle {
+            width: 100%;
+            height: 90%;
+            background-color: white;
+            position: absolute;
+            top: -5px;
+            opacity: 10%;
+            backdrop-filter: blur(11px);
+            background: blur;
+            backdrop-filter: blur(1px);
+            background-color: #000000;
+
+        }
+
+        .info-cont {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-cont .image img {
+            /* width: 35vw; */
+            animation: flowing 3s ease-in-out  infinite;
+        }
+
+        @keyframes flowing {
+            0%{
+                transform: translateY(0px);
+            }
+            50%{
+                transform: translateY(-20px);
+            }
+            100%{
+                transform: translateY(0px);
+            }
+            
+        }
+
+        .details {
+            width: 52%;
+        }
+
+
+        .details h1 {
+            font-size: 10vw;
+            font-weight: 900;
+            background: linear-gradient(179deg, #B2EBF2 0%, #D1C4E9 65%, #F8BBD0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            /* opacity: 0.5; */
+
+        }
+
+        span {
+            font-size: 2.5vw;
+        }
+
+        p {
+            font-size: 1.8vw;
+            margin-top: 32px;
+        }
+
+        .details button {
+            padding: 14px 45px;
+            background: transparent;
+            color: white;
+            outline: none;
+            border: 1px solid white;
+            border-radius: 40px;
+            margin-top: 33px;
+            font-size: 1vw;
+            transition: 0.3s ease-in-out;
+            
+        }
+
+        
+        .details button:hover {
+            transform: scale(1.1) translateY(-5px);
+            
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <!-- <span class="gradient-text">ToolVerse</span> -->
+            <img src="https://i.ibb.co/Vck6dDx6/toolverse-logo.png" alt="toolverse-logo" border="0">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="../home-page/index.html">Home</a></li>
+                <li><a href="../case-converter-tool/index.html">Tools</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Blogs</a></li>
+
+            </ul>
+        </nav>
+
+        <div class="right-head">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <button id="Log-out">Logout</i></button>
+        </div>
+    </header>
+
+    <div class="background-top-img">
+        <img src="https://i.ibb.co/21hBXW4Q/Gradient-Mesh-Light.png" alt="bg.png">
+        <div class="rectangle"></div>
+    </div>
+
+
+    <div class="info-cont">
+        <div class="image">
+            <img src="https://i.ibb.co/4wR0TL6T/Robot.png" alt="Robot.png">
+        </div>
+        <div class="details">
+            <h1>404</h1>
+            <span>This Page could not be found</span>
+            <p>You can either stay and chill here, or go back to the beginning.</p>
+            <button>BACK TO HOME</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

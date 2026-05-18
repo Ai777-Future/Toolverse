@@ -42,7 +42,7 @@
 //   }
 // });
 
-// }
+// } 
 
 // firebase auth logic
 const userValue = document.getElementById("user-value");
